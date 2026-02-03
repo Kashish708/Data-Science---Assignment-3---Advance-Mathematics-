@@ -1,4 +1,3 @@
-# Data-Science---Assignment-3---Advance-Mathematics-
 
 # Learning Probability Density Function using Non-Linear Transformation
 
