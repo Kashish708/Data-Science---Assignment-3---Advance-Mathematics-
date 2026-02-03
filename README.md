@@ -25,8 +25,8 @@ z = x + a_r \sin(b_r x)
 \]
 
 Where:
-- \( a_r = 0.05 \times (r \bmod 7) \)
-- \( b_r = 0.3 \times ((r \bmod 5) + 1) \)
+- where ar = 0.05 ∗ (r mod 7)
+- br = 0.3 ∗ (r mod 5 + 1)
 - `r` is the university roll number
 
 This transformation introduces controlled non-linearity and ensures uniqueness for each student.
