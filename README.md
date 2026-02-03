@@ -2,7 +2,7 @@
 # Learning Probability Density Function using Non-Linear Transformation
 
 ## Project Overview
-This project focuses on learning a probability density function (PDF) from real-world air quality data using a roll-number-parameterized non-linear transformation. The NO₂ (Nitrogen Dioxide) concentration from the India Air Quality Dataset is used as the input feature.
+This project focuses on learning a probability density function (PDF) from real-world air quality data using a roll-number-parameterised non-linear transformation. The NO₂ (Nitrogen Dioxide) concentration from the India Air Quality Dataset is used as the input feature.
 
 ---
 
@@ -37,7 +37,7 @@ This transformation introduces controlled non-linearity and ensures uniqueness f
 The transformed variable `z` is modelled using the following PDF:
 
 \[
-\hat{p}(z) = c \cdot e^{-\lambda (z - \mu)^2}
+p̂(z) = c ∗ e^(−λ(z−μ)^2)
 \]
 
 Where:
